@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="dependency.dependonmethods"/>
+      <class name="anotation.a1"/>
+      <class name="dependency.d2format"/>
+      <class name="attributes.a1"/>
+      <class name="dependency.real"/>
+      <class name="waits.fluentwait"/>
+      <class name="assertion.hardassert"/>
+      <class name="dependency.dependsongroups"/>
+      <class name="dependency.d1format"/>
+      <class name="assertion.soft"/>
+      <class name="waits.explicit"/>
+      <class name="waits.implicit"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
